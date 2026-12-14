@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-label="Voice controlled smart car block diagram">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0891b2"/></marker></defs>
+  <rect width="1100" height="420" fill="#07182e"/>
+  <text x="550" y="46" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Voice-Controlled Smart Car — Block Diagram</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">
+    <g><rect x="30" y="150" width="170" height="90" rx="12" fill="#0b2a4a" stroke="#22d3ee" stroke-width="2"/><text x="115" y="188" fill="#fff">Smartphone</text><text x="115" y="214" font-size="13" font-weight="400" fill="#a5f3fc">voice command app</text></g>
+    <g><rect x="255" y="150" width="160" height="90" rx="12" fill="#0b2a4a" stroke="#22d3ee" stroke-width="2"/><text x="335" y="188" fill="#fff">HC-05</text><text x="335" y="214" font-size="13" font-weight="400" fill="#a5f3fc">Bluetooth module</text></g>
+    <g><rect x="470" y="150" width="160" height="90" rx="12" fill="#164e63" stroke="#facc15" stroke-width="2"/><text x="550" y="188" fill="#fff">Arduino</text><text x="550" y="214" font-size="13" font-weight="400" fill="#a5f3fc">controller</text></g>
+    <g><rect x="685" y="150" width="170" height="90" rx="12" fill="#0b2a4a" stroke="#22d3ee" stroke-width="2"/><text x="770" y="188" fill="#fff">L298</text><text x="770" y="214" font-size="13" font-weight="400" fill="#a5f3fc">motor driver</text></g>
+    <g><rect x="910" y="100" width="160" height="70" rx="12" fill="#14532d" stroke="#4ade80" stroke-width="2"/><text x="990" y="130" fill="#fff">Left Motors</text><text x="990" y="152" font-size="13" font-weight="400" fill="#bbf7d0">OUT1 / OUT2</text></g>
+    <g><rect x="910" y="220" width="160" height="70" rx="12" fill="#14532d" stroke="#4ade80" stroke-width="2"/><text x="990" y="250" fill="#fff">Right Motors</text><text x="990" y="272" font-size="13" font-weight="400" fill="#bbf7d0">OUT3 / OUT4</text></g>
+    <g><rect x="470" y="300" width="160" height="56" rx="12" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><text x="550" y="334" fill="#e2e8f0">Battery Pack</text></g>
+  </g>
+  <g stroke="#0891b2" stroke-width="3" fill="none">
+    <path d="M200 195 H250" marker-end="url(#a)"/><path d="M415 195 H465" marker-end="url(#a)"/>
+    <path d="M630 195 H680" marker-end="url(#a)"/><path d="M855 180 L905 140" marker-end="url(#a)"/>
+    <path d="M855 215 L905 250" marker-end="url(#a)"/><path d="M600 310 L740 245" marker-end="url(#a)"/>
+  </g>
+  <text x="550" y="392" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#64748b">Original block diagram for documentation. Motor outputs: OUT1/OUT2 = left, OUT3/OUT4 = right.</text>
+</svg>

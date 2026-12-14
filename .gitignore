@@ -1,0 +1,9 @@
+# Build outputs
+*.exe
+*.out
+*.o
+a.out
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
