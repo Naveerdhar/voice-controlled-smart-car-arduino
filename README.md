@@ -2,6 +2,15 @@
 
 ![Block diagram](assets/block-diagram.svg)
 
+```mermaid
+flowchart LR
+    A[Voice command on phone] -->|Bluetooth| B[HC-05 module]
+    B -->|Serial| C[Arduino Uno]
+    C -->|Direction + PWM| D[L298 motor driver]
+    D -->|OUT1 / OUT2| E[Left motors]
+    D -->|OUT3 / OUT4| F[Right motors]
+```
+
 A diploma project (2025) by **Naveerdhar Karri** (Diploma in EEE, Andhra Polytechnic, Kakinada): a small robotic car controlled by **voice commands** sent from a smartphone over Bluetooth.
 
 ## Overview
